@@ -19,8 +19,9 @@ public class CoreservicesApplication {
 
     @PersistenceContext
     private EntityManager entityManager;
+    
 
-    @Bean
+   // @Bean
     @Transactional
     public CommandLineRunner initData() {
         return args -> {
